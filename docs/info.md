@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+
+Compare two digits—in this case, check if they are equal, or determine whether one is greater or smaller than the other.
 
 ## How to test
 
-Explain how to use your project
+Use the first two inputs with a button to enter 1s and 0s; the display will indicate the result: if the value is lower, the bottom indicator lights up; if it is higher, the top one lights up; and if they are equal, the middle one lights up.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Use two 220-ohm resistors to feed 5 volts into each input, and then compare the resulting 0 or 1 values.
