@@ -10,12 +10,11 @@ You can also include images in this folder and reference them in the markdown. E
 ## How it works
 
 
-Compare two digits—in this case, check if they are equal, or determine whether one is greater or smaller than the other.
+Simulation of an XOR gate using standard logic gates to observe its operation
 
 ## How to test
 
-Use the first two inputs with a button to enter 1s and 0s; the display will indicate the result: if the value is lower, the bottom indicator lights up; if it is higher, the top one lights up; and if they are equal, the middle one lights up.
-
+Simulation of an XOR gate using standard logic gates to demonstrate its operation; it uses two inputs, and its truth table matches that of an XOR gate.
 ## External hardware
 
 Use two 220-ohm resistors to feed 5 volts into each input, and then compare the resulting 0 or 1 values.
